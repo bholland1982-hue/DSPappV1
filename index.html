@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSP COMMAND</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="assets/dsp_logo.png" alt="Dalsimer Spitz & Peck logo" />
+      <div>
+        <h1>DSP COMMAND</h1>
+        <p>Business Intelligence & Operations Center</p>
+      </div>
+    </div>
+    <nav>
+      <button class="nav active" data-section="dashboard">Dashboard</button>
+      <button class="nav" data-section="leads">Leads</button>
+      <button class="nav" data-section="appointments">Appointments</button>
+      <button class="nav" data-section="schedule">Weekly Schedule</button>
+      <button class="nav" data-section="production">Production Worksheets</button>
+      <button class="nav" data-section="venues">Venues & Contacts</button>
+      <button class="nav" data-section="sales">Sales Team</button>
+      <button class="nav" data-section="financials">Financials</button>
+      <button class="nav" data-section="overhead">Overhead</button>
+      <button class="nav" data-section="labor">Labor</button>
+      <button class="nav" data-section="reports">Reports</button>
+      <button class="nav" data-section="ai">AI Insights</button>
+      <button class="nav" data-section="company">Company Profile</button>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <strong>Dalsimer Spitz & Peck Floral & Event Decorators</strong>
+        <span>dalsimerspitzandpeck.com</span>
+        <span>info@dspfloral.com</span>
+      </div>
+      <button id="saveBtn">Save Snapshot</button>
+    </header>
+
+    <section id="dashboard" class="section active">
+      <h2>Owner Dashboard</h2>
+      <div class="cards">
+        <div class="card"><label>Monthly Revenue</label><input class="money metric" id="monthlyRevenue" value="425000"></div>
+        <div class="card"><label>Events This Month</label><input class="metric" id="eventsMonth" value="16"></div>
+        <div class="card"><label>Leads This Week</label><input class="metric" id="leadsWeek" value="43"></div>
+        <div class="card"><label>Bookings</label><input class="metric" id="bookingsMonth" value="11"></div>
+        <div class="card"><label>Flower Cost %</label><output id="flowerPct">—</output></div>
+        <div class="card"><label>Labor Cost %</label><output id="laborPct">—</output></div>
+        <div class="card"><label>Overhead %</label><output id="overheadPct">—</output></div>
+        <div class="card"><label>Estimated Net Profit</label><output id="netProfit">—</output></div>
+      </div>
+    </section>
+
+    <section id="leads" class="section">
+      <h2>Lead Pipeline</h2>
+      <div class="toolbar"><button onclick="addRow('leadsTable')">Add Lead</button></div>
+      <table id="leadsTable"><thead><tr><th>Client</th><th>Venue</th><th>Source</th><th>Venue Salesperson</th><th>DSP Salesperson</th><th>Status</th><th>Estimate</th><th>Booked Amount</th><th>Commission %</th></tr></thead><tbody>
+        <tr><td contenteditable>Smith Wedding</td><td contenteditable>Oheka Castle</td><td contenteditable>Recommended Account</td><td contenteditable>Venue Contact</td><td contenteditable>Brian</td><td contenteditable>Estimate Given</td><td contenteditable>$18,500</td><td contenteditable>$0</td><td contenteditable>10%</td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="appointments" class="section">
+      <h2>Appointments</h2>
+      <div class="toolbar"><button onclick="addRow('appointmentsTable')">Add Appointment</button></div>
+      <table id="appointmentsTable"><thead><tr><th>Client</th><th>Date</th><th>Time</th><th>Virtual/In Person</th><th>Location</th><th>Salesperson</th><th>Estimate Given?</th><th>Booked?</th><th>Notes</th></tr></thead><tbody>
+        <tr><td contenteditable>Jones Wedding</td><td contenteditable>2026-06-05</td><td contenteditable>2:00 PM</td><td contenteditable>In Person</td><td contenteditable>Valley Stream</td><td contenteditable>Bobby</td><td contenteditable>Yes</td><td contenteditable>No</td><td contenteditable>Follow up Friday</td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="schedule" class="section">
+      <h2>Weekly Event Schedule</h2>
+      <div class="toolbar"><button onclick="addRow('scheduleTable')">Add Event</button></div>
+      <table id="scheduleTable"><thead><tr><th>Date</th><th>Venue</th><th>Client</th><th>Access Time</th><th>Photo Time</th><th>Ceremony</th><th>Strip Time</th><th>Crew</th><th>Truck</th><th>Status</th></tr></thead><tbody>
+        <tr><td contenteditable>Sat</td><td contenteditable>Park Château</td><td contenteditable>Brown Wedding</td><td contenteditable>10:00 AM</td><td contenteditable>3:30 PM</td><td contenteditable>5:00 PM</td><td contenteditable>11:30 PM</td><td contenteditable>6</td><td contenteditable>#4</td><td contenteditable>Confirmed</td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="production" class="section">
+      <h2>Production Worksheets</h2>
+      <div class="grid2">
+        <div class="panel"><h3>Flower Worksheet</h3><textarea>Event:
+Ceremony:
+Cocktail Hour:
+Reception:
+Custom Pieces:
+Designer:
+Status:</textarea></div>
+        <div class="panel"><h3>Equipment Worksheet</h3><textarea>Event:
+Chuppah/Arch:
+Candelabras:
+Vases:
+Furniture:
+Flower Walls/Backdrops:
+Loaded / Delivered / Returned:</textarea></div>
+        <div class="panel"><h3>Personal Flowers</h3><textarea>Bride Bouquet:
+Bridesmaids:
+Boutonnieres:
+Corsages:
+Parents / Grandparents:
+Completion Status:</textarea></div>
+        <div class="panel"><h3>Production Status</h3><select><option>Not Started</option><option>In Production</option><option>Complete</option><option>Loaded</option><option>Delivered</option><option>Returned</option></select></div>
+      </div>
+    </section>
+
+    <section id="venues" class="section">
+      <h2>Venues & Recommended Accounts</h2>
+      <div class="toolbar"><button onclick="addRow('venuesTable')">Add Venue</button></div>
+      <table id="venuesTable"><thead><tr><th>Venue</th><th>Location</th><th>Sales Contact</th><th>Email</th><th>Phone</th><th>Leads</th><th>Bookings</th><th>Revenue</th><th>Commission Paid</th><th>Last Visit</th></tr></thead><tbody>
+        <tr><td contenteditable>Venue Name</td><td contenteditable>NY/NJ</td><td contenteditable>Salesperson</td><td contenteditable>email@example.com</td><td contenteditable>Phone</td><td contenteditable>0</td><td contenteditable>0</td><td contenteditable>$0</td><td contenteditable>$0</td><td contenteditable></td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="sales" class="section">
+      <h2>Sales Team</h2>
+      <div class="cards small">
+        <div class="card person">Brian</div><div class="card person">Bobby</div><div class="card person">Steven</div><div class="card person">John</div><div class="card person">Maddy</div>
+      </div>
+      <table><thead><tr><th>Salesperson</th><th>Leads</th><th>Appointments</th><th>Estimates</th><th>Bookings</th><th>Revenue</th><th>Close Rate</th></tr></thead><tbody>
+        <tr><td>Brian</td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+        <tr><td>Bobby</td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+        <tr><td>Steven</td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+        <tr><td>John</td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+        <tr><td>Maddy</td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="financials" class="section">
+      <h2>Financials</h2>
+      <div class="cards">
+        <div class="card"><label>Flower Cost Monthly</label><input id="flowerCost" class="money metric" value="82500"></div>
+        <div class="card"><label>Field Labor</label><input id="fieldLabor" class="money metric" value="52000"></div>
+        <div class="card"><label>Office Payroll</label><input id="officePayroll" class="money metric" value="68000"></div>
+        <div class="card"><label>Misc Costs</label><input id="miscCosts" class="money metric" value="15000"></div>
+      </div>
+    </section>
+
+    <section id="overhead" class="section">
+      <h2>Overhead</h2>
+      <div class="grid2">
+        <div class="panel"><h3>Facilities</h3><textarea>Valley Stream Rent:
+Huntington Rent:
+NJ Rent:
+Warehouse / Storage:</textarea></div>
+        <div class="panel"><h3>Utilities</h3><textarea>Electric:
+Gas:
+Water:
+Internet:
+Phones:</textarea></div>
+        <div class="panel"><h3>Insurance & Benefits</h3><textarea>General Liability:
+Workers Comp:
+Commercial Auto:
+Health Insurance:
+Other Benefits:</textarea></div>
+        <div class="panel"><h3>Vehicles / Admin / Tech</h3><textarea>Fuel:
+Repairs:
+Leases:
+Accounting / Legal:
+ACT CRM:
+Custom Software:
+Website / Email:</textarea></div>
+      </div>
+    </section>
+
+    <section id="labor" class="section">
+      <h2>Labor</h2>
+      <table><thead><tr><th>Week</th><th>Installers</th><th>Drivers</th><th>Office Staff</th><th>Regular Hours</th><th>Overtime</th><th>Total Labor Cost</th></tr></thead><tbody>
+        <tr><td contenteditable>This Week</td><td contenteditable>20</td><td contenteditable>4</td><td contenteditable>10</td><td contenteditable></td><td contenteditable></td><td contenteditable></td></tr>
+      </tbody></table>
+    </section>
+
+    <section id="reports" class="section">
+      <h2>Reports</h2>
+      <ul class="report-list">
+        <li>Venue profitability</li><li>Salesperson close rate</li><li>Lead source ROI</li><li>Commission paid by venue</li><li>Monthly revenue vs labor</li><li>Flower cost percentage</li><li>Overhead percentage</li><li>Weekly event volume</li>
+      </ul>
+    </section>
+
+    <section id="ai" class="section">
+      <h2>AI Insights</h2>
+      <div class="panel"><p>Use this section for owner questions after uploading/exporting data into ChatGPT.</p><textarea>Examples:
+Why was profit down this month?
+Which venue generated the most revenue?
+Which salesperson has the highest close rate?
+How many virtual appointments booked?
+Which recommended accounts are worth the commission?
+What is our overhead percentage trend?</textarea></div>
+    </section>
+
+    <section id="company" class="section">
+      <h2>Company Profile</h2>
+      <div class="panel company"><img src="assets/dsp_logo.png" alt="DSP logo"><p><strong>Dalsimer Spitz & Peck Floral & Event Decorators</strong></p><p>Website: dalsimerspitzandpeck.com</p><p>Email: info@dspfloral.com</p><p>Locations: Valley Stream, Huntington, NJ</p></div>
+    </section>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
